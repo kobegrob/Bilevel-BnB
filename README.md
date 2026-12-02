@@ -47,9 +47,8 @@ The most important files for the results in the paper are the following:
 
 - Table 1: n_10, n_25, n_50 and n_100.
 - Table 2: BnB_Test.
-- Table 3: NonLinearQuad_10, NonLinearQuad_25, NonLinearQuad_50 and NonLinearQuad_100.
-- Table 4: StrongerLBNLQuad_10, StrongerLBNLQuad_25, StrongerLBNLQuad_50 and StrongerLBNLQuad_100.
-- Table 5: NonLinearLog_10, NonLinearLog_25, NonLinearLog_50 and NonLinearLog_100, StrongerLBNLLog_10, StrongerLBNLLog_25, StrongerLBNLLog_50 and StrongerLBNLLog_100.
+- Table 3: NonLinearQuad_10, NonLinearQuad_25, NonLinearQuad_50 and NonLinearQuad_100, StrongerLBNLQuad_10, StrongerLBNLQuad_25, StrongerLBNLQuad_50 and StrongerLBNLQuad_100.
+- Table 4: NonLinearLog_10, NonLinearLog_25, NonLinearLog_50 and NonLinearLog_100, StrongerLBNLLog_10, StrongerLBNLLog_25, StrongerLBNLLog_50 and StrongerLBNLLog_100.
 
 
 
