@@ -1,6 +1,7 @@
 # Bilevel Branch-and-Bound Solver
 
-This repository contains an implementation of the combinatorial branch-and-bound algorithm introduced in *(insert archive reference here)* for solving bilevel mixed-integer packing problems with interdiction constraints. The repository includes an implementation for a linear objective function, as well as two nonlinear variants: Quadratic and Logarithmic. 
+This repository contains an implementation of the combinatorial branch-and-bound algorithm introduced in 
+https://doi.org/10.48550/arXiv.2612.03854 for solving bilevel mixed-integer packing problems with interdiction constraints. The repository includes an implementation for a linear objective function, as well as two nonlinear variants: Quadratic and Logarithmic. 
 
 > **Note:** The current version has only been tested on **Linux**.
 
